@@ -4,7 +4,7 @@
 
 ## GitHub Actions
 
-Fork 后启用 Actions，打开 **CarWithin 零跑专属 v0.0.1 · Unsigned IPA**，选择 **Run workflow → main**。推送也会自动构建。成功后下载 Artifacts 中的 `CarWithin-Leapmotor-Edition-v0.0.1-unsigned`，解压外层 ZIP，得到未签名 IPA。
+Fork 后启用 Actions，打开 **CarWithin 零跑专属 v0.0.1 · Unsigned IPA**，选择 **Run workflow → main**。仅向 `main` 分支推送会自动构建，发布标签不会重复触发。成功后下载 Artifacts 中的 `CarWithin-Leapmotor-Edition-v0.0.1-unsigned`，解压外层 ZIP，得到未签名 IPA。
 
 ## 本地构建
 

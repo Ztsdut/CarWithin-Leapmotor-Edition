@@ -3,6 +3,7 @@ name: CarWithin 零跑专属 v0.0.1 · Unsigned IPA
 on:
   workflow_dispatch:
   push:
+    branches: [main]
 
 permissions:
   contents: read
