@@ -13,10 +13,10 @@ async function showLatestRelease(url) {
   document.getElementById('version').textContent = tag;
   const button = document.getElementById('download');
   button.href = 'https://github.com/' + repo + '/releases/download/' + tag + '/' + name;
-  button.textContent = '¡ı¡¡ÏÂÔØÎ´Ç©Ãû IPA';
+  button.textContent = 'â†“ã€€ä¸‹è½½æœªç­¾å IPA';
   if (/^sha256:[a-f0-9]{64}$/.test(asset.digest)) {
     const checksum = document.getElementById('checksum');
-    checksum.textContent = 'SHA-256 ¡¤ ' + asset.digest.slice(7);
+    checksum.textContent = 'SHA-256 Â· ' + asset.digest.slice(7);
     checksum.hidden = false;
   }
 }
