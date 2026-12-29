@@ -1,4 +1,4 @@
-# CarWithin · 零跑专属版 v0.0.1
+# CarWithin · 零跑专属版
 
 **简体中文** · [English](README.en.md)
 
@@ -6,9 +6,15 @@
 
 基于 [CarWithin iOS 1.3.0](https://github.com/xmz28/CarWithin/tree/v1.3.0) 的独立开源分支。通过原厂 CarLink 显示 iPhone 本机 CarPlay 主屏，声音走车载蓝牙。目前仅零跑 A10 有实车反馈，其他零跑车型尚未验证，与零跑、Apple、小米均无官方关联。
 
-[下载 v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [自行编译](SOURCE-BUILD.md) · [项目官网](https://ztsdut.github.io/CarWithin-Leapmotor-Edition/) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [许可证](LICENSE)
+[公开下载 v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [自行编译](SOURCE-BUILD.md) · [项目官网](https://ztsdut.github.io/CarWithin-Leapmotor-Edition/) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [许可证](LICENSE)
 
 > **安装前请读**　公开 IPA 未签名，需自行签名。公开源码和安装包均不提供 MFi 证书或私钥。本机 CarPlay 需要使用者有权使用的有效 MFi 配件身份，应用签名不能替代配件身份。
+
+## v0.0.2 · MFi 配件身份来源
+
+零跑专属版的授权本地构建沿用 CarWithin iOS 1.3.0 发行包内的配件身份。根据[上游构建说明](https://github.com/xmz28/CarWithin/blob/v1.3.0/SOURCE-BUILD.md)，上游维护者沿用了 1.0.10 发行包的身份资源。上述说明用于标注来源，不代表 Apple 或零跑官方背书。
+
+应用优先读取本机钥匙串里的有效身份，再尝试加载包内身份。源码和 GitHub Actions 构建产物均不含配件身份。iOS 安装签名与 MFi 配件认证相互独立。
 
 ## 在 A10 上连接
 
@@ -31,7 +37,7 @@ A10 实车报告的投屏区域为 2560×1200。分辨率和帧率可独立选�
 | 原生（实验） | 2560×1200 | 匹配车机报告的投屏区域，负载最高 |
 | 标准 2∶1 | 1280×640 | 保留 2∶1 画布供兼容性对照 |
 
-**默认 30 FPS**。60 FPS 是实验选项。样车声明 H.264 Level 3.1，高清、原生及 60 FPS 组合超出该声明。已在 A10 实车观察到连接、主屏出画与蓝牙播放；未逐档完成 v0.0.1 实车验证。日志中的发送 FPS 不能代表车机实际刷新率。
+**默认 30 FPS**。60 FPS 是实验选项。样车声明 H.264 Level 3.1，高清、原生及 60 FPS 组合超出该声明。已在 A10 实车观察到连接、主屏出画与蓝牙播放；未逐档完成实车验证。日志中的发送 FPS 不能代表车机实际刷新率。
 
 ## 反馈问题
 
@@ -39,6 +45,6 @@ A10 实车报告的投屏区域为 2560×1200。分辨率和帧率可独立选�
 
 ## 来源与许可
 
-本仓库从 v0.0.1 开始独立版本管理。Ztsdut 于 2026-12-29 整理发布。修改涵盖 BLE 热点交接、CarLink 工作模式协商、横屏窗口与可见区域、本机 CarPlay 重试、视频规格和诊断。应用版本为 0.0.1（构建 1）。
+本仓库从 v0.0.1 开始独立版本管理。Ztsdut 于 2026-12-29 整理发布。修改涵盖 BLE 热点交接、CarLink 工作模式协商、横屏窗口与可见区域、本机 CarPlay 重试、视频规格和诊断。
 
 感谢 [xmz28/CarWithin](https://github.com/xmz28/CarWithin)、tds-car-kit、[OpenXPlay-Stream](https://github.com/OpenXPlay/OpenXPlay-Stream) 和 [CarBridge](https://github.com/karllee830/CarBridge) 的开源工作。协议字段和窗口行为参考了 CarBridge。完整组合程序按 **AGPL-3.0-only** 发布，保留原作者和第三方各自的版权声明与许可。详见 [LICENSE](LICENSE)、[第三方声明](THIRD_PARTY_NOTICES.txt) 和 [上游说明](https://github.com/xmz28/CarWithin/blob/v1.3.0/README.md)。

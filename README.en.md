@@ -1,4 +1,4 @@
-# CarWithin · Leapmotor Edition v0.0.1
+# CarWithin · Leapmotor Edition
 
 [简体中文](README.md) · **English**
 
@@ -6,9 +6,15 @@
 
 This independent fork of [CarWithin for iOS 1.3.0](https://github.com/xmz28/CarWithin/tree/v1.3.0) sends the iPhone’s local CarPlay display to the vehicle over CarLink. Audio uses Bluetooth. Only the **Leapmotor A10** has been tested in a vehicle. Other Leapmotor models remain unverified. This project is unaffiliated with Leapmotor, Apple and Xiaomi.
 
-[Download v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [Build instructions](SOURCE-BUILD.md) · [Website](https://ztsdut.github.io/CarWithin-Leapmotor-Edition/) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [License](LICENSE)
+[Public download v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [Build instructions](SOURCE-BUILD.md) · [Website](https://ztsdut.github.io/CarWithin-Leapmotor-Edition/) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [License](LICENSE)
 
 > **Before installing**　Sign the public IPA yourself. Local CarPlay also requires a valid MFi accessory identity that you are authorized to use. Neither the source nor the IPA includes MFi certificates or private keys. App signing and accessory authentication are separate steps.
+
+## v0.0.2 · MFi accessory identity provenance
+
+The authorized local build uses the accessory identity bundled with the CarWithin iOS 1.3.0 release. The [upstream build notes](https://github.com/xmz28/CarWithin/blob/v1.3.0/SOURCE-BUILD.md) trace those resources to the 1.0.10 release. This attribution does not imply endorsement by Apple or Leapmotor.
+
+The app checks the device Keychain for a valid identity before loading the bundled identity. Source code and GitHub Actions artifacts contain no accessory identity. iOS app signing and MFi authentication are separate.
 
 ## Connect an A10
 
@@ -31,7 +37,7 @@ The tested A10 reported a 2560×1200 projection area. Stop projection before cha
 | Native (experimental) | 2560×1200 | Matches the reported projection area. Highest decoding load. |
 | Standard | 1280×640 | Alternative 2:1 aspect ratio. |
 
-**30 FPS is the default.** The 60 FPS option is experimental. HD, native and 60 FPS exceed the test vehicle’s advertised H.264 Level 3.1. Connection, main-screen projection and Bluetooth audio have worked on the A10. The full set of v0.0.1 profiles has yet to be verified in a vehicle. Logged transmit FPS does not measure the panel refresh rate.
+**30 FPS is the default.** The 60 FPS option is experimental. HD, native and 60 FPS exceed the test vehicle’s advertised H.264 Level 3.1. Connection, main-screen projection and Bluetooth audio have worked on the A10. The full set of profiles has yet to be verified in a vehicle. Logged transmit FPS does not measure the panel refresh rate.
 
 ## Feedback
 
