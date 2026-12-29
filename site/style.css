@@ -2,3 +2,15 @@
 @media(max-width:850px){.hero,.block{grid-template-columns:100%;gap:32px;padding:45px 0}nav div{display:none}nav{height:68px}.hero p{max-width:100%;font-size:17px}.hero .note{font-size:14px}.hero h1{font-size:clamp(49px,13vw,72px)}figure{margin:12px auto 0;width:96%;max-width:590px}figure:before{inset:-16% -7%}figcaption{margin-top:29px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:20px 6px}.buttons{gap:17px;font-size:15px}.btn{padding:13px 17px}.block p{margin-bottom:10px}body{font-size:16px}.spec{padding:20px}li{padding-left:45px}li:before{width:31px;line-height:31px}summary,h3{font-size:18px}small{font-size:12px}.brand{font-size:21px}.repo{padding:5px 14px}.stats b{font-size:19px}}
 @media(max-width:375px){.buttons{font-size:14px;gap:10px}.btn{padding:12px}.stats b{font-size:16px}dd,dt{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+#feedback .block{align-items:start;overflow-wrap:anywhere}
+#feedback form{min-width:0;display:grid;gap:16px;background:white;padding:clamp(16px,3vw,34px);border:1px solid #dce4dc;border-radius:20px}
+#feedback label,#feedback legend{font-weight:650}
+#feedback input,#feedback textarea{display:block;width:100%;min-width:0;line-height:1.5;font-family:inherit;font-size:16px;border:1px solid #c8d2ca;border-radius:9px;padding:10px;margin-top:6px;color:inherit;background:#fafbf7}
+#feedback input[hidden]{display:none}
+#feedback textarea{resize:vertical}
+#feedback fieldset{border:0;padding:0;margin:0;min-width:0}
+#feedback span{font-size:14px;color:#48635d}
+#feedback strong{color:#a52a23}
+#feedback button{font:inherit;font-weight:bold;cursor:pointer;border:none}
+#feedback button:disabled{opacity:.55;cursor:default}
