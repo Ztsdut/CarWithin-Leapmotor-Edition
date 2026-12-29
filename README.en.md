@@ -6,7 +6,7 @@
 
 This independent fork of [CarWithin for iOS 1.3.0](https://github.com/xmz28/CarWithin/tree/v1.3.0) sends the iPhone’s local CarPlay display to the vehicle over CarLink. Audio uses Bluetooth. Only the **Leapmotor A10** has been tested in a vehicle. Other Leapmotor models remain unverified. This project is unaffiliated with Leapmotor, Apple and Xiaomi.
 
-[Download v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [Build instructions](SOURCE-BUILD.md) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [License](LICENSE)
+[Download v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [Build instructions](SOURCE-BUILD.md) · [Website](https://ztsdut.github.io/CarWithin-Leapmotor-Edition/) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [License](LICENSE)
 
 > **Before installing**　Sign the public IPA yourself. Local CarPlay also requires a valid MFi accessory identity that you are authorized to use. Neither the source nor the IPA includes MFi certificates or private keys. App signing and accessory authentication are separate steps.
 

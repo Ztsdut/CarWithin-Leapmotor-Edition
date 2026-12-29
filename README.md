@@ -6,7 +6,7 @@
 
 基于 [CarWithin iOS 1.3.0](https://github.com/xmz28/CarWithin/tree/v1.3.0) 的独立开源分支。通过原厂 CarLink 显示 iPhone 本机 CarPlay 主屏，声音走车载蓝牙。目前仅零跑 A10 有实车反馈，其他零跑车型尚未验证，与零跑、Apple、小米均无官方关联。
 
-[下载 v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [自行编译](SOURCE-BUILD.md) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [许可证](LICENSE)
+[下载 v0.0.1](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/tag/v0.0.1) · [自行编译](SOURCE-BUILD.md) · [项目官网](https://ztsdut.github.io/CarWithin-Leapmotor-Edition/) · [GitHub Actions](https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/actions/workflows/build-unsigned-ipa.yml) · [许可证](LICENSE)
 
 > **安装前请读**　公开 IPA 未签名，需自行签名。公开源码和安装包均不提供 MFi 证书或私钥。本机 CarPlay 需要使用者有权使用的有效 MFi 配件身份，应用签名不能替代配件身份。
 
