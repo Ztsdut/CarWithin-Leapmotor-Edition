@@ -1,4 +1,4 @@
-name: CarWithin 零跑专属 v0.0.1 · Unsigned IPA
+name: CarWithin 零跑专属 v0.0.2 · Unsigned IPA
 
 on:
   workflow_dispatch:
@@ -62,17 +62,17 @@ jobs:
             echo "Unexpected identity or provisioning material in app"
             exit 1
           fi
-          test "$(plutil -extract CFBundleShortVersionString raw "$app/Info.plist")" = "0.0.1"
+          test "$(plutil -extract CFBundleShortVersionString raw "$app/Info.plist")" = "0.0.2"
           mkdir Payload
           ditto "$app" Payload/CarWithin.app
-          ipa=CarWithin-Leapmotor-Edition-v0.0.1-unsigned.ipa
+          ipa=CarWithin-Leapmotor-Edition-v0.0.2-unsigned.ipa
           /usr/bin/zip -qry "$ipa" Payload
           unzip -tq "$ipa"
           shasum -a 256 "$ipa"
 
       - uses: actions/upload-artifact@v4
         with:
-          name: CarWithin-Leapmotor-Edition-v0.0.1-unsigned
-          path: CarWithin-Leapmotor-Edition-v0.0.1-unsigned.ipa
+          name: CarWithin-Leapmotor-Edition-v0.0.2-unsigned
+          path: CarWithin-Leapmotor-Edition-v0.0.2-unsigned.ipa
           if-no-files-found: error
           compression-level: 0

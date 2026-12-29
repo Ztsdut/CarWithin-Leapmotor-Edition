@@ -264,7 +264,7 @@ fn start(head_unit: &str, local: &str, trust_dir: &Path, auth_port: u16, client_
     let link = Arc::new(diagnostics::ObservedLink { inner: StaticClinkLink(addresses), events: events.clone() });
     let mut options = video_options();
     options.device_id = client_id.to_owned();
-    events.diagnostic(format!("Leapmotor Edition v0.0.1 workModes=769：认证请求字段7沿用 BLE 安装标识，长度={}字节", options.device_id.len()));
+    events.diagnostic(format!("Leapmotor Edition v0.0.2 workModes=769：认证请求字段7沿用 BLE 安装标识，长度={}字节", options.device_id.len()));
     options.media_tap = Some(events.clone());
     options.picture_size = Some(canvas);
     options.a10_fps = fps;
