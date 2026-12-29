@@ -39,23 +39,23 @@
 <section class="shade" id="feedback"><div class="wrap block">
 <div><small>04　/　FEEDBACK</small><h2>问题反馈</h2>
 <p>遇到连接、画面或声音问题？请告诉我当时的操作和实际结果，也欢迎提出改进建议。</p>
-<p>反馈和图片将由 <a href="https://formsubmit.co/" rel="noreferrer">FormSubmit</a> 转发至项目邮箱，不会发布到 GitHub。请先遮挡车牌、位置、配对码等隐私信息。</p>
-<p>如果提交失败，请将内容和图片直接发到 <a href="mailto:carplay2leapmotor@163.com">carplay2leapmotor@163.com</a>。</p></div>
-<form method="post" action="https://formsubmit.co/carplay2leapmotor@163.com" enctype="multipart/form-data" target="_blank" rel="noopener">
-<input type="hidden" name="_subject" value="CarWithin 零跑专属版 · 用户反馈">
+<p>目前请使用邮件发送反馈。请先遮挡车牌、位置、配对码等隐私信息。</p>
+<p>收件邮箱为 <a href="mailto:carplay2leapmotor@163.com">carplay2leapmotor@163.com</a>。</p></div>
+<form method="dialog">
+
 <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
 <label>车型及版本（选填）<input name="设备" maxlength="150" placeholder="零跑 A10、iOS 版本、App 版本"></label>
 <label>反馈内容<textarea name="message" rows="5" maxlength="4000" required placeholder="请描述问题或建议…"></textarea></label>
 <label>回复邮箱（选填）<input name="email" type="email" autocomplete="email" maxlength="254" placeholder="如需回复，请留下邮箱"></label>
-<fieldset><legend>添加图片（选填）</legend>
+<fieldset hidden><legend>添加图片（选填）</legend>
 <span>最多 3 张 JPG 或 PNG，合计不超过 10 MB。</span>
 <input aria-label="图片 1" type="file" name="attachment" accept="image/jpeg,image/png">
 <input aria-label="图片 2" type="file" name="attachment2" accept="image/jpeg,image/png">
 <input aria-label="图片 3" type="file" name="attachment3" accept="image/jpeg,image/png">
 <strong role="alert"></strong></fieldset>
-<button class="btn" type="submit">提交反馈 ↗</button>
-<span>请在新页面中完成验证并查看提交结果。</span>
+<button class="btn" type="submit" disabled>打开邮件草稿 ↗</button>
+<span id="delivery" role="status">请在邮件应用中确认收件人、添加图片并发送。</span>
 </form></div></section>
-<script src="./feedback.js" defer></script>
+<script src="./feedback.js?v=163" defer></script>
 </main>
 <footer><div class="wrap"><b>CarWithin　/　Leapmotor Edition</b><p>基于 <a href="https://github.com/xmz28/CarWithin">CarWithin</a> 的社区项目，与零跑、Apple、小米无官方关联。</p><a href="https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/blob/main/LICENSE">AGPL-3.0-only</a>　·　<a href="https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/blob/main/README.en.md">English guide ↗</a><p>累计访客　<span id="visitors">统计中…</span>　·　<a href="https://busuanzi.9420.ltd/" rel="noreferrer">不蒜子统计</a></p></div></footer><script src="./visitors.js"></script></html>

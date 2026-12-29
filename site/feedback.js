@@ -11,6 +11,38 @@ function validatePhotos() {
   return !error;
 }
 photos.forEach(input => input.addEventListener('change', validatePhotos));
-feedback.addEventListener('submit', event => {
-  if (!validatePhotos()) event.preventDefault();
+const endpoint = feedback.dataset.endpoint;
+const delivery = document.getElementById('delivery');
+const submitFeedback = feedback.querySelector('button');
+submitFeedback.disabled = false;
+if (endpoint) {
+  feedback.querySelector('fieldset').hidden = false;
+  submitFeedback.textContent = '提交反馈';
+  delivery.textContent = '反馈和图片将通过网易邮箱转发给项目维护者。';
+}
+feedback.addEventListener('submit', async event => {
+  event.preventDefault();
+  if (!validatePhotos()) return;
+  const data = new FormData(feedback);
+  if (!data.get('message').trim()) {
+    delivery.textContent = '请填写反馈内容。';
+    return;
+  }
+  if (!endpoint) {
+    const body = ['车型及版本：' + data.get('设备'), '回复邮箱：' + data.get('email'), '', data.get('message')].join('\r\n');
+    location.href = 'mailto:carplay2leapmotor@163.com?subject=' + encodeURIComponent('CarWithin 零跑专属版 · 用户反馈') + '&body=' + encodeURIComponent(body);
+    return;
+  }
+  submitFeedback.disabled = true;
+  delivery.textContent = '发送中…';
+  try {
+    const result = await fetch(endpoint, {method:'POST', body:data, credentials:'omit', signal:AbortSignal.timeout(60000)});
+    if (!result.ok || (await result.json()).ok !== true) throw new Error();
+    delivery.textContent = '邮件服务器已接收反馈，谢谢！';
+    feedback.reset();
+  } catch {
+    delivery.textContent = '未能确认发送结果。请通过上方邮箱直接发送反馈。';
+  } finally {
+    submitFeedback.disabled = false;
+  }
 });
