@@ -39,3 +39,12 @@
 #install h3{padding-left:43px;min-height:31px}
 .jump{gap:6px}.jump a{font-size:14px;padding:6px 10px}
 }
+
+#feedback .export-steps li{padding:14px 0 14px 43px;font-size:16px}
+#feedback .export-steps li:before{top:15px;width:29px;line-height:29px}
+#feedback .export-steps b{color:#103830}
+#feedback code{font-size:14px}
+#feedback #remove-log{background:none;color:#006c55;text-decoration:underline;font-size:15px;padding:5px 0}
+#feedback #loghint{font-size:15px;margin:6px 0}
+#feedback #excerpt textarea{font-family:monospace;font-weight:400}
+#feedback [hidden]{display:none}
