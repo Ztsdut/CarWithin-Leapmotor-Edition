@@ -14,3 +14,28 @@
 #feedback strong{color:#a52a23}
 #feedback button{font:inherit;font-weight:bold;cursor:pointer;border:none}
 #feedback button:disabled{opacity:.55;cursor:default}
+
+#install{padding:clamp(46px,6vw,94px) 0;overflow-wrap:anywhere}
+#install>p{max-width:760px}
+.jump{display:flex;gap:10px;flex-wrap:wrap;margin:24px 0 12px}
+.jump a{background:#e0f5e9;font-weight:650;font-size:15px;border-radius:24px;padding:7px 15px;text-decoration:none}
+.jump a:hover{background:#c9ead8}
+#install li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:5%;align-items:start;padding-block:38px}
+#install li:before{top:38px}
+#install p+p,#install h3+p{margin-top:12px}
+#install .check{color:#00684d;border-left:3px solid #53bd92;padding-left:12px;font-size:16px}
+.shot{align-self:center;text-align:center;font-size:14px;background:#edf2ed;border-radius:18px;padding:clamp(12px,2vw,26px);color:#435f55}
+.shot img{border-radius:6px;margin:0 auto 14px;height:auto;cursor:zoom-in}
+.shot .win{max-width:196px;margin-block:20px}
+.shot .phone{max-width:188px}
+.path{display:grid;gap:2px;text-align:left;font-size:16px;max-width:355px;margin:0 auto 14px;border-radius:12px;overflow:hidden}
+.path>*{padding:9px 16px;background:white}
+.path b{color:#00684d;background:#d4f3e4}
+#stuck{margin-top:8px}
+#stuck p b{font-size:inherit}
+@media(max-width:850px){
+#install li{grid-template-columns:100%;gap:20px;padding:26px 0}
+#install li:before{top:23px}
+#install h3{padding-left:43px;min-height:31px}
+.jump{gap:6px}.jump a{font-size:14px;padding:6px 10px}
+}

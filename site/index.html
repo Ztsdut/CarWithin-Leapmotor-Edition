@@ -4,7 +4,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CarWithin 零跑专属版 · 下载与连接指南</title>
 <meta name="description" content="把 iPhone 的 CarPlay 主屏带到零跑原厂 CarLink。零跑 A10 已实车测试，Lafa5 已有车主反馈可用。查看下载安装、连接与显示设置。">
-<link rel="stylesheet" href="./style.css">
+<link rel="stylesheet" href="./style.css?v=guide">
 <script defer src="./release.js?v=2"></script>
 <header><nav class="wrap"><a class="brand" href="#top"><svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#10372f"/><path d="M7 26L16 12 22 23 28 13 34 24" stroke="#8ff7bd" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>CarWithin</a><div><a href="#install">安装教程</a><a href="#connect">连接车机</a><a href="#faq">常见问题</a><a href="#feedback">问题反馈</a></div><a class="repo" href="https://github.com/Ztsdut/CarWithin-Leapmotor-Edition">GitHub ↗</a></nav></header>
 <main id="top">
@@ -17,11 +17,54 @@
 <figure><div class="device"><img src="./route.svg" alt="虚构的横屏导航界面示意，左侧为转向与音乐控件，右侧为路线"></div><figcaption>界面示意图，非实车截图</figcaption></figure>
 </section>
 <div class="band"><div class="wrap stats"><div><small>实车反馈可用</small><b>A10 · Lafa5</b></div><div><small>画面尺寸</small><b>4 档可选</b></div><div><small>目标帧率</small><b>30 / 60 FPS <i>实验</i></b></div><div><small>声音输出</small><b>车载蓝牙</b></div></div></div>
-<section class="wrap block" id="install"><div><small>01　/　INSTALL</small><h2>安装到 iPhone</h2><p>准备 Windows 电脑、数据线和自己的 Apple 账户。建议用电脑打开本页下载。</p><a class="more" href="https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/latest">发行说明 ↗</a></div>
-<div>
-<ol><li><h3>下载 IPA 和 Sideloadly</h3>点击页首下载按钮，在 GitHub 发行页的 Assets 下选择 .ipa 文件，无需解压。前往 <a href="https://sideloadly.io/">Sideloadly 官网 ↗</a> 下载 Windows 版，按官网要求安装 iTunes 和 iCloud。</li>
-<li><h3>连接手机并签名</h3>用数据线连接电脑，解锁手机并信任自己的电脑。打开 Sideloadly，核对 iDevice，拖入 IPA，填入自己的 Apple 账户，点击 Start。按提示验证，等到出现 Done。请勿把密码或验证码发给他人。</li>
-<li><h3>首次打开 CarWithin</h3>若提示未受信任，在「设置 → 通用 → VPN 与设备管理」里核对并信任本次签名账户。若提示需要开发者模式，到「设置 → 隐私与安全性 → 开发者模式」开启并按提示重启确认。</li></ol></div></section>
+<section class="wrap" id="install">
+<small>01　/　INSTALL　·　WINDOWS + IPHONE</small>
+<h2>7 步装好 CarWithin</h2>
+<p>请在自己的 Windows 电脑上打开本页，准备一部 iOS 16 或更新版本的 iPhone、一根能传数据的线和自己的 Apple 账户。安装时不用去车里。点击截图可查看大图。</p>
+<div class="jump"><a href="#get-ipa">1–2　下载文件</a><a href="#usb">3–5　连接与安装</a><a href="#first-open">6–7　首次打开</a><a href="#stuck">遇到问题 ↓</a></div>
+<ol>
+<li id="get-ipa"><div><h3>电脑上下载 CarWithin 安装包</h3>
+<p>打开 <a href="https://github.com/Ztsdut/CarWithin-Leapmotor-Edition/releases/latest" target="_blank" rel="noopener">GitHub 最新发行页 ↗</a>，向下滚动到 <b>Assets（附件）</b>。只看到标题时，点左侧小三角展开。</p>
+<p>点击名称以 <b>.ipa</b> 结尾的蓝色链接。下面两项 Source code 是源码，安装时用不到。下载完成后不要解压，也不用双击。</p>
+<p class="check">按 Ctrl + J 打开浏览器下载记录，点击文件夹图标找到安装包，保留这个窗口。</p></div>
+<div class="shot"><a href="./guide/assets.png" target="_blank" rel="noopener"><img src="./guide/assets.png" width="960" height="226" alt="GitHub 附件列表，第一行文件名以 .ipa 结尾"></a>GitHub 实际截图 · 版本号可能变化，认准 .ipa 后缀</div></li>
+<li><div><h3>安装电脑工具 Sideloadly</h3>
+<p>进入 <a href="https://sideloadly.io/" target="_blank" rel="noopener">Sideloadly 官网 ↗</a>。一般的 64 位电脑点紫色按钮左侧的 <b>Windows</b>。不确定时，按 Win + I，打开「系统 → 系统信息」，查看「系统类型」。</p>
+<p>按官网 Windows 提示准备网页版 iTunes 和 iCloud，再双击下载的 Sideloadly 安装程序，按提示完成安装。已经安装且能识别手机的用户可直接继续。</p>
+<p class="check">从电脑开始菜单搜索 Sideloadly，打开后能看到左侧的 IPA 图标。</p></div>
+<div class="shot"><a href="./guide/windows.png" target="_blank" rel="noopener"><img class="win" src="./guide/windows.png" width="244" height="61" alt="左侧 Windows 适用于 64 位，右侧为 32-bit"></a>Sideloadly 官网截图 · 只有 32 位系统才选右侧</div></li>
+<li id="usb"><div><h3>用数据线连接并解锁 iPhone</h3>
+<p>把手机直接插到电脑 USB 接口。若电脑出现询问，选择「继续」。手机弹出「要信任此电脑吗？」时，确认是自己的电脑，点<b>信任</b>，再在手机上输入锁屏密码。</p>
+<p>以前信任过这台电脑，可能不会再弹窗。回到电脑，看 Sideloadly 顶部的 <b>iDevice</b> 下拉框。</p>
+<p class="check">出现你的 iPhone 名称就可以继续。仍为空？<a href="#stuck">查看排查方法</a>。</p></div>
+<div class="shot"><a href="./guide/trust.png" target="_blank" rel="noopener"><img class="phone" src="./guide/trust.png" width="439" height="565" alt="iPhone 信任电脑弹窗，英文 Trust 表示信任"></a><a href="https://support.apple.com/zh-cn/109054">Apple 支持截图 ↗</a> · Trust 就是「信任」</div></li>
+<li><div><h3>把安装包拖到 IPA 图标上</h3>
+<p>把第 1 步找到的文件拖到 Sideloadly 左侧的 <b>IPA</b> 图标上。也可以点图标，在「下载」文件夹里选中安装包，点「打开」。</p>
+<p>核对 <b>iDevice</b> 是自己的手机，在 <b>Apple account / Apple ID</b> 一栏填自己的 Apple 账户。Advanced options 保持默认。</p>
+<p class="check">图标下方应出现 CarWithin 文件名。先核对手机、文件和账户，再点 Start。</p></div>
+<div class="shot"><a href="./guide/sideloadly.png" target="_blank" rel="noopener"><img src="./guide/sideloadly.png" width="640" height="263" alt="Sideloadly 窗口，左侧为 IPA，右上为设备和账户，下方是 Start"></a><a href="https://sideloadly.io/">Sideloadly 官方示例 ↗</a> · 图中 Taurine 是示例，你要选择 CarWithin</div></li>
+<li><div><h3>点 Start，等安装完成</h3>
+<p>保持电脑联网、手机连接。若要求验证 Apple 账户，只在确认来源的电脑客户端或 Apple 验证窗口中操作。本站不会索要密码或验证码。</p>
+<p>等待窗口底部显示 <b>Done</b>。如果手机询问是否允许安装，请核对 App 和账户后再确认。</p>
+<p class="check">在 iPhone 主屏幕向下滑动，搜索 CarWithin，找到图标后点开。</p></div>
+<div class="shot"><div class="path"><b>Start　开始安装</b><span>等待签名和安装，保持连接</span><b>Done　安装完成</b></div>状态示意 · Idle 表示空闲，尚未开始</div></li>
+<li id="first-open"><div><h3>提示「未受信任的开发者」怎么办？</h3>
+<p>如果已能正常打开，直接跳到<a href="#connect">连接车机</a>。如果只提示需要开发者模式，转到第 7 步。</p>
+<p>在 iPhone 上打开「设置 → 通用 → VPN 与设备管理」。找到「开发者 App」，点第 4 步使用的账户，核对后点「信任」，保持联网并按提示确认。不要信任陌生账户。</p>
+<p class="check">回到主屏幕再点一次 CarWithin。</p></div>
+<div class="shot"><div class="path"><span>设置　›　通用</span><b>VPN 与设备管理</b><span>开发者 App　›　自己的账户</span><b>信任</b></div>iPhone 菜单示意 · 仅在出现提示时操作</div></li>
+<li><div><h3>提示「需要开发者模式」怎么办？</h3>
+<p>打开「设置 → 隐私与安全性」，滚动到底部附近，点「开发者模式」。阅读系统安全提示，确认愿意开启后打开开关，按提示重启。</p>
+<p>重启后解锁，在弹窗里再次确认开启，按提示输入锁屏密码。若找不到入口，先确认安装已完成，并尝试打开一次 App。</p>
+<p class="check">看到 CarWithin 首页，安装就完成了。<a href="#connect">接着连接零跑车机 ↓</a></p></div>
+<div class="shot"><div class="path"><span>设置　›　隐私与安全性</span><b>开发者模式　›　开启</b><span>重启 iPhone 并解锁</span><b>再次确认开启</b></div>菜单示意 · <a href="https://developer.apple.com/documentation/xcode/enabling-developer-mode-on-a-device/">Apple 开发者模式说明 ↗</a></div></li>
+</ol>
+<div class="spec" id="stuck"><h3>卡在哪一步？</h3>
+<p><b>下载了 ZIP</b>　回到<a href="#get-ipa">第 1 步</a>重新选择 .ipa 文件，直接改后缀无法安装。</p>
+<p><b>电脑找不到手机</b>　解锁手机，换一根能传数据的线或另一个 USB 口。先在 iTunes 中确认能看到手机，再重新打开 Sideloadly。</p>
+<p><b>Start 变灰或出现红字</b>　先核对设备、安装包和账户是否齐全。仍失败时保留最后一行报错，遮住邮箱和设备编号后<a href="#feedback">发送截图反馈</a>。</p>
+<p><b>几天后打不开</b>　免费账户签名通常有效 7 天。用原账户重新安装，或按<a href="https://sideloadly.io/">官方说明</a>设置自动刷新。先别删除手机上的 App。</p></div>
+</section>
 <section id="connect" class="shade"><div class="wrap block"><div><small>02　/　CONNECT</small><h2>连接零跑车机</h2><p>零跑 A10 已实车测试，Lafa5 也有车主反馈可用。</p><p>以下步骤以 A10 为例，请停车后操作。Lafa5 的菜单和可用显示设置可能因车机版本而异。</p></div><div>
 <ol><li><h3>先试声音，再选主屏</h3>将 iPhone 与车机配对，用蓝牙音乐播放一首歌。打开 CarWithin，允许蓝牙和本地网络权限，选择「CarLink（实验）」，在 CarPlay 分组关闭「副屏纯地图」。</li>
 <li><h3>选择画面和帧率</h3>进入「设置 → 输出设置 → 原厂车机（实验）」。首次建议选 1280×600、30 FPS。停止投屏后可修改，重新连接生效。</li>
